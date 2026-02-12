@@ -57,7 +57,7 @@ https://huggingface.co/spaces/Danielfonseca1212/CODEVIEWERv2.0
 ## 🚀 Como Usar
 
 ### Demo Online (Recomendado)
-Acesse o [demo funcional no Hugging Face Spaces](https://huggingface.co/spaces/Danielfonseca1212/CodeReviewer) e comece a analisar código imediatamente!
+Acesse o https://huggingface.co/spaces/Danielfonseca1212/CODEVIEWERv2.0 e comece a analisar código imediatamente!
 
 ### Executar Localmente
 
